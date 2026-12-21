@@ -1,5 +1,5 @@
 # Welcome to OpenLearn
 
-Open **Your first reading** under **Materials**. Select a passage, ask Socrates a question and try the short quiz.
+OpenLearn helps you study course materials with Socrates, your AI tutor.
 
-Then open **Reading with purpose.pdf**. Use the library rule to decide whether Leila can keep her book.
+To finish this introduction, complete the two assignments below in **Socratic** mode. Then open **Unit 2** for a short opinion essay.
