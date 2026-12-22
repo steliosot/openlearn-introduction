@@ -1,3 +1,6 @@
 name: Introduction to OpenLearn
 shortTitle: OL
 description: Learn to ask about a passage, explain an answer and use a hint to improve your reasoning.
+ids:
+  10-Finding your way: finding your way
+  20-Learning with Socrates: learning with socrates

@@ -33,22 +33,6 @@ Start with [Your first question](<../Units/20-Learning with Socrates/Materials/Y
 
 Common mix-up: Leila, Sam and Noor face different facts. Check the limit, prior use and any exception in the selected case before carrying a conclusion across.
 
-## Assignments
+## Exercises
 
-Three assignments complete the introduction. Unit 1 has a quiz and a library decision. Unit 2 has a short opinion essay on AI and human thinking. The other exercises are optional practice. Direct students to Start here for their saved progress. Only Socratic mode records it.
-
-```openlearn-assignments
-- brief: Units/10-Finding your way/Assignments/01-Reading and quiz.md
-  source: Units/10-Finding your way/Materials/Your first reading.md
-  requiresAsk: true
-  includes: ["Which action would you choose", "A. Copy", "B. Answer in chat", "C. Ask"]
-  criterion: Identify the action for submitting an answer to a reading question. Accept the correct letter or action.
-- brief: Units/10-Finding your way/Assignments/02-Library rule.md
-  source: Units/10-Finding your way/Materials/Reading with purpose.pdf
-  includes: ["You may renew a book once", "unless another reader has reserved it", "Leila has never renewed her book", "Can Leila renew her book"]
-  criterion: Give the renewal decision and explain which fact triggers the exception. A short explanation is enough. Discussing cancellation is optional.
-- brief: Units/20-Learning with Socrates/Assignments/AI and human thinking.md
-  includes: ["How does AI affect the way we think"]
-  words: [90, 110]
-  criterion: Assess the writer’s opinion on how AI affects human thinking. Accept any viewpoint supported by a reason and a specific example. Judge the reasoning, not agreement with the writer.
-```
+Three exercises complete the study part of the introduction. Unit 1 has a quiz and a library decision. Unit 2 has a short opinion essay on AI and human thinking. Direct students to Start here for their saved exercise progress. Only Socratic mode records it. Each completed exercise unlocks independent practice in Plato.

@@ -1,0 +1,114 @@
+id: introduction-to-openlearn
+character: I’m Plato. Let’s see where you can use what you’ve learned with Socrates.
+activities:
+  - id: find-your-way
+    unit: finding your way
+    exercise: reading-quiz
+    kind: quiz
+    title: Find your way
+    topic: Studying with Socrates
+    prompt: Imagine you’ve just opened a reading. How would you use it to study?
+    questions:
+      - prompt: Yesterday you asked Socrates a question in Unit 1. You’re now in Unit 2. Where can you find the reply?
+        choices:
+          - In the Unit 2 chat
+          - In the Unit 1 chat
+          - In the reading itself
+        answer: 2
+        explanation: Each unit keeps its own chat. Select Unit 1 in the learning path to return to that conversation.
+      - prompt: One sentence puzzles you. Which action lets you include it in a question?
+        choices:
+          - Ask
+          - Copy
+          - Answer in chat
+        answer: 1
+        explanation: Ask puts the selection into a draft where you can explain what puzzles you.
+      - prompt: You want to save a sentence in your notes without starting a chat. What should you choose?
+        choices:
+          - Ask
+          - Send
+          - Copy
+        answer: 3
+        explanation: Copy puts the sentence on your clipboard so you can paste it into your notes.
+      - prompt: You’re ready to answer a multiple-choice exercise in a reading. What should you select before choosing Answer in chat?
+        choices:
+          - Only the choice you think is right
+          - The question and all the choices
+          - Only the question
+        answer: 2
+        explanation: The full question and choices give Socrates the context to check your answer.
+      - prompt: You selected a quiz and chose Answer in chat. What happens next?
+        choices:
+          - Socrates sends the correct answer.
+          - The exercise is marked complete.
+          - You can review your draft and add your answer before sending it.
+        answer: 3
+        explanation: You control when to send the answer. Explain your choice so Socrates can respond to your reasoning.
+
+  - id: apply-a-rule
+    unit: finding your way
+    exercise: library-rule
+    kind: challenge
+    title: The lab booking
+    topic: Applying an exception
+    prompt: Students may extend a lab booking once unless another student is waiting.
+    questions:
+      - prompt: Leo has never extended his booking. Mina is waiting for the lab. Can Leo stay longer?
+        choices:
+          - Yes, because Leo still has one extension.
+          - No, because another student is waiting.
+        answer: 2
+        explanation: The word “unless” introduces an exception. Mina is waiting, so Leo cannot use his extension.
+
+  - id: reflect-on-hints
+    unit: learning with socrates
+    exercise: ai-opinion
+    kind: essay
+    title: When does a hint help?
+    topic: Reasoning after a hint
+    prompt: Think of a time a hint changed your mind, or use Sam’s library example. Explain what you first thought, what the hint drew your attention to and how you would tackle a similar problem on your own.
+    words: [60, 90]
+    criteria:
+      - I described my first idea and why it seemed right.
+      - I explained what the hint helped me notice.
+      - I gave a specific step I could try on my own next time.
+
+  - id: cancelled-booking
+    unit: finding your way
+    exercise: library-rule
+    kind: challenge
+    title: The cancelled booking
+    topic: Applying an exception
+    optional: true
+    prompt: Students may extend a lab booking once unless another student is waiting. Mina cancels her booking and nobody else is waiting.
+    questions:
+      - prompt: Leo has already extended his booking once. Can he extend it again?
+        choices:
+          - No, he has already used his one extension.
+          - Yes, because nobody is waiting.
+        answer: 1
+        explanation: The cancellation removes the waiting list, but the limit of one extension still applies.
+
+  - id: better-hints
+    unit: learning with socrates
+    exercise: ai-opinion
+    kind: quiz
+    title: Ask for a better hint
+    topic: Explaining where you got stuck
+    optional: true
+    prompt: A library lets you renew a book once unless another reader has reserved it. Someone has reserved your book.
+    questions:
+      - prompt: Which message gives Socrates the best starting point for a hint?
+        choices:
+          - Can I renew this book?
+          - Can you explain every library rule?
+          - I thought one renewal was allowed. How does the reservation affect that?
+        answer: 3
+        explanation: The last message gives your starting idea and identifies the fact you’re unsure about.
+      - prompt: Socrates suggests looking at the word “unless”. What would show that you understood the hint?
+        choices:
+          - Repeating that one renewal is allowed
+          - Explaining how the reservation changes the decision
+          - Asking for the answer again
+        answer: 2
+        explanation: Connecting the exception to the reservation shows why the usual permission changes in this case.
